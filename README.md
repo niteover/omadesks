@@ -1,4 +1,4 @@
-# Omaspaces
+# Omadesks
 
 [Русский](README.ru.md)
 
@@ -16,7 +16,7 @@ Click one to go there. A terminal running Claude Code or Codex gets its own logo
 ## Install
 
 ```sh
-omarchy plugin add https://github.com/niteover/omaspaces.git --enable
+omarchy plugin add https://github.com/niteover/omadesks.git --enable
 ```
 
 It needs Omarchy 4 (tested on 4.6). It goes on the left side of the bar. Omarchy's own workspaces stay next to it until you turn them off:
@@ -28,8 +28,8 @@ omarchy plugin disable omarchy.workspaces
 ## Update and remove
 
 ```sh
-omarchy plugin update niteover.omaspaces
-omarchy plugin remove niteover.omaspaces
+omarchy plugin update niteover.omadesks
+omarchy plugin remove niteover.omadesks
 omarchy plugin enable omarchy.workspaces
 ```
 
@@ -37,7 +37,7 @@ The last line brings the standard workspaces back if you turned them off.
 
 ## If an app has the wrong logo
 
-Apps it doesn't know get a generic icon. Open an [issue](https://github.com/niteover/omaspaces/issues) with the window class from `hyprctl clients`, or add it yourself: put an SVG in `icons/logos` and a line in `icons/icons.json`.
+Apps it doesn't know get a generic icon. Open an [issue](https://github.com/niteover/omadesks/issues) with the window class from `hyprctl clients`, or add it yourself: put an SVG in `icons/logos` and a line in `icons/icons.json`.
 
 ## Privacy
 
@@ -48,7 +48,7 @@ It reads the list of open windows and running programs on your computer to pick 
 - [Omapult](https://github.com/niteover/omapult): a control deck on one key
 - [Omapult theme](https://github.com/niteover/omarchy-omapult-theme): the same colors across the system
 - [Omabrow](https://github.com/niteover/omabrow): a live camera notch for MacBooks
-- [Omari](https://github.com/niteover/omarchy-omari): an assistant you can talk to or text
+- [Omamari](https://github.com/niteover/omamari): an assistant you can talk to or text
 
 ## License
 

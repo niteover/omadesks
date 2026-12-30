@@ -7,7 +7,7 @@ import qs.Ui
 // Столы логотипами того, что на них открыто. Одна сетка: значок 22, шаг 30. Текущий отмечен чертой снизу, пустой стол точкой.
 BarWidget {
   id: root
-  moduleName: "niteover.omaspaces"
+  moduleName: "niteover.omadesks"
   implicitWidth: row.implicitWidth + 8
   implicitHeight: barSize
 

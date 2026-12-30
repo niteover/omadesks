@@ -1,4 +1,4 @@
-# Omaspaces
+# Omadesks
 
 [English](README.md)
 
@@ -16,7 +16,7 @@
 ## Установка
 
 ```sh
-omarchy plugin add https://github.com/niteover/omaspaces.git --enable
+omarchy plugin add https://github.com/niteover/omadesks.git --enable
 ```
 
 Нужна Omarchy 4 (проверялся на 4.6). Встаёт в левую часть панели. Обычные столы Omarchy остаются рядом, пока их не выключишь:
@@ -28,8 +28,8 @@ omarchy plugin disable omarchy.workspaces
 ## Обновление и удаление
 
 ```sh
-omarchy plugin update niteover.omaspaces
-omarchy plugin remove niteover.omaspaces
+omarchy plugin update niteover.omadesks
+omarchy plugin remove niteover.omadesks
 omarchy plugin enable omarchy.workspaces
 ```
 
@@ -37,7 +37,7 @@ omarchy plugin enable omarchy.workspaces
 
 ## Если у программы не тот логотип
 
-Незнакомые программы получают общий значок. Напиши в [Issues](https://github.com/niteover/omaspaces/issues) и приложи класс окна из `hyprctl clients`, или добавь сам: SVG в `icons/logos` и строку в `icons/icons.json`.
+Незнакомые программы получают общий значок. Напиши в [Issues](https://github.com/niteover/omadesks/issues) и приложи класс окна из `hyprctl clients`, или добавь сам: SVG в `icons/logos` и строку в `icons/icons.json`.
 
 ## Что он читает
 
@@ -48,7 +48,7 @@ omarchy plugin enable omarchy.workspaces
 - [Omapult](https://github.com/niteover/omapult): пульт на одной клавише
 - [Тема Omapult](https://github.com/niteover/omarchy-omapult-theme): те же цвета во всей системе
 - [Omabrow](https://github.com/niteover/omabrow): живой вырез камеры на MacBook
-- [Омари](https://github.com/niteover/omarchy-omari): помощница, с которой можно говорить и переписываться
+- [Omamari](https://github.com/niteover/omamari): помощница, с которой можно говорить и переписываться
 
 ## Лицензия
 
