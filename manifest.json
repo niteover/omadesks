@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "niteover.omaspaces",
+  "name": "Omaspaces",
+  "version": "1.0.0",
+  "author": "niteover",
+  "license": "MIT",
+  "description": "Workspaces shown as the logos of the apps open on them",
+  "repository": "https://github.com/niteover/omaspaces",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Omaspaces",
+    "description": "Workspaces shown as the logos of the apps open on them",
+    "category": "Workspaces",
+    "allowMultiple": false,
+    "defaultSection": "left"
+  }
+}
